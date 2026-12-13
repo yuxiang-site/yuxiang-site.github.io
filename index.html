@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuxiang Wei</title>
+  <link rel="canonical" href="https://yuxiangwei.me/">
+  <meta http-equiv="refresh" content="0; url=https://yuxiangwei.me/">
+  <script>
+    // Keep bookmarks to sections and papers whose identifiers have changed.
+    const anchors = new Map([
+      ["publications", "research"],
+      ["refs", "research"],
+      ["invited-talks", "talks"],
+      ["awards-and-honors", "awards"],
+      ["yuxiang", "top"],
+      ["avatar", "top"],
+      ["ref-wei2026toward", "ref-ssr"],
+      ["ref-xia2025livesweagent", "ref-livesweagent"],
+      ["ref-copet2025cwm", "ref-cwm2025"],
+      ["ref-wei2025arcticsnowcoder", "ref-snowcoder"],
+      ["ref-liu2024evaluating", "ref-evalperf"],
+      ["ref-lozhkov2024starcoder2", "ref-starcoder2"],
+      ["ref-ding2024xft", "ref-xft"],
+      ["ref-wei2024magicoder", "ref-magicoder"],
+      ["ref-wei2023copiloting", "ref-repilot"],
+      ["ref-xia2023automated", "ref-repairstudy"],
+      ["ref-liu2022coverage", "ref-tzer"],
+      ["ref-li2021character", "ref-10.1007/s00371-021-02218-y"]
+    ]);
+    const target = new URL("https://yuxiangwei.me/");
+    if (location.pathname === "/static/documents/Magicoder-Talk-Snowflake.pdf") {
+      target.pathname = location.pathname;
+    }
+    target.search = location.search;
+    target.hash = anchors.get(location.hash.slice(1)) ?? location.hash;
+    location.replace(target.href);
+  </script>
+</head>
+<body>
+  <p>Yuxiang Wei’s homepage has moved to <a href="https://yuxiangwei.me/">yuxiangwei.me</a>.</p>
+</body>
+</html>
