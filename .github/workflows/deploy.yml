@@ -28,6 +28,7 @@ jobs:
         run: |
           mkdir public
           cp index.html public/index.html
+          cp favicon.ico google1a0adb827ad679a9.html public/
           cp index.html public/404.html
       - uses: actions/upload-pages-artifact@v4
         with:
